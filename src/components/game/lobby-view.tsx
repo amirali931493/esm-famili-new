@@ -128,7 +128,7 @@ export function LobbyView({ game }: { game: EsmFamilGame }) {
             <span className="ef-muted text-sm">{showSettings ? "▲" : "▼"}</span>
           </button>
           <p className="ef-muted mt-1 text-xs leading-5">
-            {catsOn} دسته فعال • حرف: {""}
+            {catsOn} دسته فعال • حرف:{" "}
             {state.settings.letterMode === "random" ? "تصادفی 🎲" : state.settings.selectedLetter} •
             زمان: {state.settings.timerEnabled ? `${toFa(state.settings.timerSeconds)} ثانیه` : "نامحدود"}
           </p>
