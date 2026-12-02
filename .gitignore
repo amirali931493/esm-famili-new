@@ -1,0 +1,41 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next.js
+.next/
+out/
+build/
+dist/
+
+# env & secrets
+.env
+.env*.local
+
+# logs
+dev.log
+server.log
+*.log
+
+# db
+db/
+*.sqlite
+*.db
+
+# misc
+.DS_Store
+*.pem
+.vercel
+.turbo
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# sandbox workspace (not part of the app)
+scripts/
+tests/
+download/
+tool-results/
+skills/
+examples/
+.zscripts/
